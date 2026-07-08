@@ -74272,7 +74272,7 @@ s($,"aFp","apq",()=>A.WN(A.bH([B.hQ],t.r)))
 s($,"aGn","aq0",()=>{var q=t.K
 return new A.a46(new A.Rx(A.m(q,A.a2("a9<br>")),A.m(q,t.V4)))})
 s($,"aGp","aq1",()=>new A.a_O(A.m(t.N,A.a2("a9<br?>?(br?)"))))
-s($,"aDF","adj",()=>A.c([A.I_("assets/facebook-icon.svg","Facebook","https://www.facebook.com/juwelzan"),A.I_("assets/github.svg","Github","https://github.com/juwelzan"),A.I_("assets/gmail.svg","Email","https://mail.google.com/mail/u/0/?fs=1&to=juwelzan@gmail.com&tf=cm"),A.I_("assets/whatsapp-icon.svg","Whatsapp","https://wa.me/8801796075911"),A.I_("assets/linkedin.svg","Linkedin","https://www.linkedin.com/in/juwelzan/")],A.a2("t<HZ>")))
+s($,"aDF","adj",()=>A.c([A.I_("assets/facebook-icon.svg","Facebook","https://www.facebook.com/juwelzan"),A.I_("assets/github.svg","Github","https://github.com/juwelzan"),A.I_("assets/gmail.svg","Email","https://mail.google.com/mail/u/0/?fs=1&to=juwelxan@gmail.com&tf=cm"),A.I_("assets/whatsapp-icon.svg","Whatsapp","https://wa.me/8801796075911"),A.I_("assets/linkedin.svg","Linkedin","https://www.linkedin.com/in/juwelzan/")],A.a2("t<HZ>")))
 s($,"aBF","ane",()=>A.ax(4278848010))
 s($,"aBE","and",()=>A.ax(4280229663))
 s($,"aCo","agt",()=>{var q=null
